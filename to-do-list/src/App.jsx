@@ -1,13 +1,12 @@
-import TodoApp from "./components/TudoApp";
+import TodoApp from "./components/TudoApp.jsx";
 
-export default function App(){
+export default function App() {
   return (
     <div className="container">
-      <h1>Todu list hehe</h1>
+      <h1>Todu list</h1>
       <p>Conditional Rendering • Lists • keys • Controlled input</p>
       <TodoApp />
     </div>
-    
-  )
 
+  )
 }
